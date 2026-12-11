@@ -314,7 +314,7 @@ while running:
                 del active_channels[aircraft_id]
 
         # Prevent excessive volume when mixing
-        mix_gain = MASTER_VOLUME / max(1, len(planes))
+        mix_gain = MASTER_VOLUME / max(1, len(planes))**0.05
 
         # ------------------------------------------
         # PROCESS INDIVIDUAL AIRCRAFT

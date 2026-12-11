@@ -6,6 +6,10 @@ What if the sky was a nightclub and every aircraft was a DJ?
 
 DJ Sky is an interactive aviation data sonification application that transforms real-world air traffic into a dynamic spatial audio experience. Aircraft become individual DJs, with their music influenced by airline identity, geographical position, distance and altitude.
 
+## Demo
+
+![DJ Sky Interface](media/screenshot.png)
+
 ## Features
 
 - **Live aviation data:** Real-time aircraft tracking using the OpenSky Network API.
