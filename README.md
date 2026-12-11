@@ -1,6 +1,6 @@
 # DJ SKY 🎧✈️
 
-### THE WORLD IS ON AUX.
+### FLIGHTS ON AUX.
 
 What if the sky was a nightclub and every aircraft was a DJ?
 
@@ -42,7 +42,7 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Create a `sounds` directory and add your own appropriately licensed audio files. Refer to the sound mappings in `audio.py` for filenames.
+Create a `sounds` directory and add your own audio files. Refer to the sound mappings in `audio.py` for filenames.
 
 At minimum, provide `default.mp3` and `unknown.mp3`.
 
@@ -58,7 +58,7 @@ Aircraft data is retrieved from the OpenSky Network and filtered according to th
 
 Each aircraft is assigned an audio channel. Its relative geographical position determines stereo panning, while distance and altitude influence volume.
 
-Aircraft arrivals, departures and flight behaviour also trigger messages in an animated nightclub-style chat.
+Aircraft arrivals, departures and flight behaviour also trigger messages in an animated livestream-style chat.
 
 ## Project Structure
 
@@ -91,6 +91,6 @@ Commercial music is not distributed with this repository. Users must provide the
 
 Victoria Veprek
 
-Built as a personal project exploring the intersection of aviation, software engineering, signal processing and creative technology.
+Built as a personal project exploring the intersection of aviation, software engineering, signal processing and creative technology. This was created post-exam where I came out not feeling confident about how I did.
 
 *Because apparently the sky needed a DJ.*
